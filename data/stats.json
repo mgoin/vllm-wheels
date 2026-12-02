@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T18:15:03.305211Z",
+  "generated_at": "2026-12-02T01:04:19.148752Z",
   "total_records": 1013,
   "unique_wheels": 905,
   "release_versions": 97,
@@ -33,9 +33,9 @@
     "xpu": 17
   },
   "architectures": {
-    "aarch64": 283,
+    "aarch64": 285,
     "arm64": 22,
-    "x86_64": 708
+    "x86_64": 706
   },
   "python_tags": {
     "cp310": 56,
