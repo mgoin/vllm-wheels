@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T01:04:19.148752Z",
-  "total_records": 1013,
-  "unique_wheels": 905,
+  "generated_at": "2026-12-03T06:07:40.230027Z",
+  "total_records": 1025,
+  "unique_wheels": 911,
   "release_versions": 97,
   "latest_release": "0.34.0",
   "channels": {
-    "commit": 64,
+    "commit": 76,
     "nightly": 12,
     "release": 937
   },
   "sources": {
     "github": 511,
-    "wheels.vllm.ai": 502
+    "wheels.vllm.ai": 514
   },
   "variants": {
     "cpu": 160,
@@ -21,8 +21,8 @@
     "cu126": 11,
     "cu129": 110,
     "cu130": 100,
-    "cu132": 34,
-    "default": 350,
+    "cu132": 40,
+    "default": 356,
     "rocm100": 5,
     "rocm101": 1,
     "rocm700": 11,
@@ -33,16 +33,16 @@
     "xpu": 17
   },
   "architectures": {
-    "aarch64": 285,
+    "aarch64": 289,
     "arm64": 22,
-    "x86_64": 706
+    "x86_64": 714
   },
   "python_tags": {
     "cp310": 56,
     "cp311": 56,
     "cp312": 75,
     "cp314": 2,
-    "cp38": 768,
+    "cp38": 780,
     "cp39": 56
   }
 }
